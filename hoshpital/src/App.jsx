@@ -1,7 +1,7 @@
-import AppRoutes from "./routes";
+import LandingPage from "./pages/LandingPage";
 
 const App = () => {
-  return <AppRoutes />;
+  return <LandingPage />;
 };
 
 export default App;
